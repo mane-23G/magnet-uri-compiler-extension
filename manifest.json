@@ -1,0 +1,27 @@
+{
+    "manifest_version": 3,
+    "name": "Magnet Magnet",
+    "description": "Captures a screenshot of the visible tab when the extension icon is clicked and sends it to a server.",
+    "version": "1.0",
+    "action": {
+      "default_popup": "",
+      "default_title": "Download Show Magnets"
+    },
+    "permissions": [
+      "activeTab",  
+      "tabs",
+      "scripting"      
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "commands": {
+        "_execute_action": {
+            "suggested_key": {
+                "default": "Ctrl+B",
+                "mac": "Command+B"
+            }
+        }
+    }
+  }
+  
